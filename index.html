@@ -132,17 +132,11 @@
 
         <div class="gallery-container">
           <div class="gallery-item">
-            <img
-              src="gallery1.webp"
-              alt="Luxury vehicle exterior detailing"
-            />
+            <img src="gallery1.webp" alt="Luxury vehicle exterior detailing" />
           </div>
 
           <div class="gallery-item">
-            <img
-              src="gallery2.png"
-              alt="Professional car interior detailing"
-            />
+            <img src="gallery2.png" alt="Professional car interior detailing" />
           </div>
 
           <div class="gallery-item">
@@ -159,33 +153,49 @@
         </p>
       </section>
       <section id="booking" class="booking">
-    <div class="section-heading">
-        <p class="eyebrow">BOOK YOUR APPOINTMENT</p>
-        <h2>Schedule Your Detail</h2>
-        <p>Tell us about your vehicle and the service you need.</p>
-    </div>
+        <div class="section-heading">
+          <p class="eyebrow">BOOK YOUR APPOINTMENT</p>
+          <h2>Schedule Your Detail</h2>
+          <p>Tell us about your vehicle and the service you need.</p>
+        </div>
 
-    <form id="booking-form">
-        <input type="text" id="customer-name" placeholder="Your full name" required>
+        <form id="booking-form">
+          <input
+            type="text"
+            id="customer-name"
+            placeholder="Your full name"
+            required
+          />
 
-        <input type="tel" id="customer-phone" placeholder="Phone number" required>
+          <input
+            type="tel"
+            id="customer-phone"
+            placeholder="Phone number"
+            required
+          />
 
-        <input type="text" id="vehicle" placeholder="Vehicle (e.g. Toyota Camry)" required>
+          <input
+            type="text"
+            id="vehicle"
+            placeholder="Vehicle (e.g. Toyota Camry)"
+            required
+          />
 
-        <select id="service" required>
+          <select id="service" required>
             <option value="">Select a service</option>
             <option>Exterior Wash</option>
             <option>Interior Deep Cleaning</option>
             <option>Full Detailing</option>
             <option>Paint Correction</option>
             <option>Ceramic Coating</option>
-        </select>
+          </select>
 
-        <input type="date" id="booking-date" required>
+          <input type="date" id="booking-date" required />
 
-        <button type="submit">Request Booking</button>
-    </form>
-</section>
+          <button type="submit">Request Booking</button>
+        </form>
+        <p id="booking-status" class="booking-status"></p>
+      </section>
       <section id="contact" class="contact">
         <div class="contact-content">
           <p class="eyebrow">GET IN TOUCH</p>
