@@ -158,7 +158,34 @@
           Illustrative photography — not actual customer work.
         </p>
       </section>
+      <section id="booking" class="booking">
+    <div class="section-heading">
+        <p class="eyebrow">BOOK YOUR APPOINTMENT</p>
+        <h2>Schedule Your Detail</h2>
+        <p>Tell us about your vehicle and the service you need.</p>
+    </div>
 
+    <form id="booking-form">
+        <input type="text" id="customer-name" placeholder="Your full name" required>
+
+        <input type="tel" id="customer-phone" placeholder="Phone number" required>
+
+        <input type="text" id="vehicle" placeholder="Vehicle (e.g. Toyota Camry)" required>
+
+        <select id="service" required>
+            <option value="">Select a service</option>
+            <option>Exterior Wash</option>
+            <option>Interior Deep Cleaning</option>
+            <option>Full Detailing</option>
+            <option>Paint Correction</option>
+            <option>Ceramic Coating</option>
+        </select>
+
+        <input type="date" id="booking-date" required>
+
+        <button type="submit">Request Booking</button>
+    </form>
+</section>
       <section id="contact" class="contact">
         <div class="contact-content">
           <p class="eyebrow">GET IN TOUCH</p>
