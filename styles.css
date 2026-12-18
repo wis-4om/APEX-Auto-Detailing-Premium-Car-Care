@@ -365,3 +365,48 @@ header {
   font-size: 20px;
   font-weight: 700;
 }
+.booking {
+    padding: 90px 8%;
+    background: #ffffff;
+}
+
+#booking-form {
+    max-width: 650px;
+    margin: 40px auto 0;
+    display: grid;
+    gap: 18px;
+}
+
+#booking-form input,
+#booking-form select {
+    width: 100%;
+    padding: 16px;
+    border: 1px solid #d5dfeb;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: inherit;
+    outline: none;
+    background: #f8fafd;
+    color: var(--navy);
+}
+
+#booking-form input:focus,
+#booking-form select:focus {
+    border-color: var(--blue);
+}
+
+#booking-form button {
+    padding: 16px;
+    border: none;
+    border-radius: 8px;
+    background: var(--navy);
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+#booking-form button:hover {
+    background: var(--blue);
+}
