@@ -446,3 +446,53 @@ header {
 .floating-whatsapp:hover {
   transform: scale(1.1);
 }
+
+/* CUSTOM 404 ERROR PAGE */
+
+.error-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px 20px;
+    background: var(--light);
+}
+
+.error-page h1 {
+    font-size: clamp(100px, 20vw, 180px);
+    color: var(--navy);
+    margin: 10px 0;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.error-page h2 {
+    font-size: 28px;
+    color: var(--navy);
+    margin-bottom: 15px;
+}
+
+.error-page p {
+    color: var(--text);
+    font-size: 16px;
+    max-width: 450px;
+    line-height: 1.7;
+}
+
+.error-button {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 15px 28px;
+    background: var(--navy);
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: background 0.3s ease;
+}
+
+.error-button:hover {
+    background: var(--blue);
+}
